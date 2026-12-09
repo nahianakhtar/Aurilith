@@ -30,10 +30,10 @@ Primary source verified November 27, 2026: [IRS Instructions for Forms 1099 MISC
 ```bash
 ruff check .
 mypy --strict src
-PYTHONPATH=src pytest -q
+pytest -q
 PYTHONPATH=src python3 -m tax_verifier.server --host 127.0.0.1 --port 8094
 ```
 
 ## License
 
-MIT License. Copyright (c) 2026 Nahian Akhtar, Subvenyx Systems International.
+Apache License, Version 2.0. Copyright (c) 2026 Nahian Akhtar, Subvenyx Systems International.

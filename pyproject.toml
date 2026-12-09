@@ -7,7 +7,7 @@ name = "aurilith"
 version = "1.0.0"
 description = "128 Bit Cryptographic Merkle Tax and Benford Invoice Verifier"
 readme = "README.md"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 requires-python = ">=3.12"
 authors = [{ name = "Nahian Akhtar" }]
 dependencies = []
@@ -29,3 +29,7 @@ ignore = ["E501"]
 [tool.mypy]
 python_version = "3.12"
 strict = true
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
