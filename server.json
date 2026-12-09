@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-11-25/server.schema.json",
+  "name": "io.github.nahianakhtar/aurilith",
+  "description": "128 Bit Cryptographic Merkle Tax and Benford Invoice Verifier",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/nahianakhtar/Aurilith",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "http://127.0.0.1:8094/mcp"
+    }
+  ]
+}
