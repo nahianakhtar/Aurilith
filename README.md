@@ -2,7 +2,7 @@
 
 Author: **NAHIAN AKHTAR** · Systems Design, Protocol, ML and Applied AI Engineer (New York, USA) · [subvenyx.com](https://subvenyx.com/)
 
-Python 3.12 invoice reconciliation, 2026 federal reporting scenarios, Benford first digit anomaly review, and SHA 256 Merkle inclusion proofs with zero external runtime dependencies under the MIT License.
+Python 3.12 invoice reconciliation, 2026 federal reporting scenarios, Benford first digit anomaly review, and SHA 256 Merkle inclusion proofs with zero external runtime dependencies under the Apache License, Version 2.0.
 
 ## Federal Payment Categories
 
